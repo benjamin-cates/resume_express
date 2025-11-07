@@ -1,7 +1,6 @@
 import { Document, Link, Page, StyleSheet, Text, View } from "@react-pdf/renderer"
 import ReactPDF from "@react-pdf/renderer"
 import { Experience, Resume } from "../schema";
-import { Section } from "../components/section";
 import { iconsReactPdf } from "../components/icons";
 
 
